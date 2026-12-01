@@ -1,5 +1,6 @@
 halo
 perkenalkan nama saya yani
 saya prodi Teknik Informatika
+Kelas C
 Semester 7
 di Kampus STMIK Palangkaraya
